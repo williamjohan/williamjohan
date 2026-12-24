@@ -21,6 +21,13 @@ I lead mobile development at Bapenda, the City of Surabaya's revenue agency. Our
 | [**Embun**](https://embun-dock.vercel.app) | A dynamic island and dock for Windows that idles at 16 MB of RAM. | Rust, Windows API |
 | [**Bara**](https://karhutla-app-livid.vercel.app) | A fire risk map of Kalimantan built from 61,390 NASA hotspots. Team project. | Next.js, MapLibre, Python |
 
+## Latest releases
+
+<!-- releases:start -->
+- [**Embun v0.1.10**](https://github.com/williamjohan/embun-releases/releases/tag/v0.1.10), 7 Dec 2026
+- [**LacakNet v1.2.1**](https://github.com/williamjohan/lacaknet/releases/tag/v1.2.1), 4 Dec 2026
+<!-- releases:end -->
+
 ## Tools I work with
 
 - **Mobile:** Flutter, Dart, Kotlin
