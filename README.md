@@ -1,13 +1,14 @@
+<p>
 <a href="https://www.williamjohanp.my.id/en">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <img src="assets/banner-light.svg" width="100%" alt="William Johan Pakpahan, software engineer and mobile team lead. Building apps that scale.">
   </picture>
 </a>
+</p>
 
 <details>
 <summary><b>Bahasa Indonesia</b></summary>
-<br>
 
 Saya memimpin pengembangan aplikasi mobile di Bapenda, Badan Pendapatan Daerah Kota Surabaya. Aplikasi kami dipakai petugas parkir di lapangan dan warga yang mengecek tagihan pajaknya. Saya juga membangun back-office berbasis web dan aplikasi Windows dengan Rust.
 
@@ -29,6 +30,8 @@ Saya memimpin pengembangan aplikasi mobile di Bapenda, Badan Pendapatan Daerah K
 - **Desktop:** Rust, Tauri, Windows API
 - **Web dan backend:** Next.js, TypeScript, ASP.NET Core, Laravel
 - **Data dan cloud:** Oracle, MySQL, Supabase, Firebase
+
+---
 
 </details>
 
