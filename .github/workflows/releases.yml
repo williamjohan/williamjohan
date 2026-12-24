@@ -2,7 +2,7 @@ name: Update latest releases
 
 on:
   schedule:
-    - cron: "17 23 * * *" # 06:17 WIB
+    - cron: "17 */3 * * *" # every 3 hours
   workflow_dispatch:
   push:
     branches: [main]
@@ -25,11 +25,12 @@ jobs:
         run: python3 .github/scripts/update_releases.py
       - name: Commit only when a release changed
         run: |
-          if git diff --quiet README.md; then
+          git add README.md releases.json
+          if git diff --cached --quiet; then
             echo "No new release."
             exit 0
           fi
           git config user.name "William Johan Pakpahan"
           git config user.email "163702289+williamjohan@users.noreply.github.com"
-          git commit -m "Update latest releases (automated)" README.md
+          git commit -m "Update latest releases (automated)"
           git push

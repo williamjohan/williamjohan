@@ -1,11 +1,19 @@
-"""Fill the "Latest releases" section of README.md from GitHub Releases."""
+"""Fill the "Latest releases" section of README.md and releases.json from GitHub Releases.
+
+releases.json is also read by williamjohanp.my.id, so keep its keys and fields stable.
+A product shows up by itself once its repo has a published release.
+"""
 import json
 import os
 import re
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-PRODUCTS = {"Embun": "williamjohan/embun-releases", "LacakNet": "williamjohan/lacaknet"}
+PRODUCTS = {
+    "embun": ("Embun", "williamjohan/embun-releases"),
+    "lacaknet": ("LacakNet", "williamjohan/lacaknet"),
+    "bara": ("Bara", "williamjohan/karhutla-app"),
+}
 START, END = "<!-- releases:start -->", "<!-- releases:end -->"
 WIB = timezone(timedelta(hours=7))
 
@@ -17,18 +25,22 @@ def latest(repo):
     )
     with urllib.request.urlopen(request, timeout=30) as response:
         releases = [r for r in json.load(response) if not r["draft"]]
-    if not releases:
-        raise SystemExit(f"No published release in {repo}; README left unchanged.")
-    return max(releases, key=lambda r: r["published_at"])
+    return max(releases, key=lambda r: r["published_at"], default=None)
 
 
 def main():
-    rows = []
-    for name, repo in PRODUCTS.items():
+    rows, data = [], {}
+    for key, (name, repo) in PRODUCTS.items():
         release = latest(repo)
+        if not release:
+            print(f"{name}: no published release yet")
+            continue
         date = datetime.fromisoformat(release["published_at"].replace("Z", "+00:00")).astimezone(WIB)
-        version = "v" + re.sub(r"[^0-9A-Za-z.\-]", "", release["tag_name"]).lstrip("v")
-        rows.append((date, f"- [**{name} {version}**]({release['html_url']}), {date.day} {date:%b %Y}"))
+        version = re.sub(r"[^0-9A-Za-z.\-]", "", release["tag_name"]).lstrip("v")
+        rows.append((date, f"- [**{name} v{version}**]({release['html_url']}), {date.day} {date:%b %Y}"))
+        data[key] = {"version": version, "date": f"{date:%Y-%m-%d}", "url": release["html_url"]}
+    if not rows:
+        raise SystemExit("No releases found; files left unchanged.")
     rows.sort(reverse=True)
 
     with open("README.md", encoding="utf-8") as file:
@@ -40,6 +52,9 @@ def main():
     lines = "\n".join(line for _, line in rows)
     with open("README.md", "w", encoding="utf-8") as file:
         file.write(f"{head}{START}\n{lines}\n{END}{tail}")
+    with open("releases.json", "w", encoding="utf-8") as file:
+        json.dump(data, file, indent=2)
+        file.write("\n")
 
 
 if __name__ == "__main__":
