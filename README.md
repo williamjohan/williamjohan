@@ -7,34 +7,6 @@
 </a>
 </p>
 
-<details>
-<summary><b>Bahasa Indonesia</b></summary>
-
-Saya memimpin pengembangan aplikasi mobile di Bapenda, Badan Pendapatan Daerah Kota Surabaya. Aplikasi kami dipakai petugas parkir di lapangan dan warga yang mengecek tagihan pajaknya. Saya juga membangun back-office berbasis web dan aplikasi Windows dengan Rust.
-
-[Portofolio](https://www.williamjohanp.my.id) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/williamjohanp)
-
-### Karya pilihan
-
-| Project | Kegunaannya | Dibangun dengan |
-| :-- | :-- | :-- |
-| [**TS Park**](https://play.google.com/store/apps/details?id=id.go.surabaya.tsparkbapenda) | Aplikasi parkir digital resmi Kota Surabaya. Lebih dari 1.000 unduhan di Google Play. | Flutter, Cubit, SignalR |
-| [**Surabaya&nbsp;Tax**](https://play.google.com/store/apps/details?id=id.go.surabaya.surabayatax) | Delapan jenis pajak daerah dalam satu aplikasi untuk warga dan pelaku usaha. | Flutter, Cubit, Hive |
-| [**LacakNet**](https://github.com/williamjohan/lacaknet) | Menjelaskan kenapa situs atau server game tidak bisa dibuka di Windows, lalu membantu memperbaikinya. Open source. | Rust, Tauri 2 |
-| [**Embun**](https://embun-dock.vercel.app) | Dynamic island dan dock untuk Windows, hanya memakai 16 MB RAM saat diam. | Rust, Windows API |
-| [**Bara**](https://karhutla-app-livid.vercel.app) | Peta risiko kebakaran hutan dan lahan di Kalimantan dari 61.390 titik panas NASA. Project tim. | Next.js, MapLibre, Python |
-
-### Teknologi yang saya pakai
-
-- **Mobile:** Flutter, Dart, Kotlin
-- **Desktop:** Rust, Tauri, Windows API
-- **Web dan backend:** Next.js, TypeScript, ASP.NET Core, Laravel
-- **Data dan cloud:** Oracle, MySQL, Supabase, Firebase
-
----
-
-</details>
-
 I lead mobile development at Bapenda, the City of Surabaya's revenue agency. Our apps are used by parking officers in the street and by residents checking their tax bills. I also build web back offices, and Windows apps in Rust.
 
 [Portfolio](https://www.williamjohanp.my.id/en) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/williamjohanp)
