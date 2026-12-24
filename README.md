@@ -20,6 +20,7 @@ I lead mobile development at Bapenda, the City of Surabaya's revenue agency. Our
 | [**LacakNet**](https://github.com/williamjohan/lacaknet) | Explains why a site or game server won't open on Windows, then helps fix it. Open source. | Rust, Tauri 2 |
 | [**Embun**](https://embun-dock.vercel.app) | A dynamic island and dock for Windows that idles at 16 MB of RAM. | Rust, Windows API |
 | [**Bara**](https://karhutla-app-livid.vercel.app) | A fire risk map of Kalimantan built from 61,390 NASA hotspots. Team project. | Next.js, MapLibre, Python |
+| [**SPK&nbsp;Karhutla**](https://www.williamjohanp.my.id/en/projects/spk-karhutla) | Ranks which districts in West Kalimantan to help first during wildfires, with the reasons. Team project, limited access. | Next.js, AHP, SAW |
 
 ## Latest releases
 
