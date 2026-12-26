@@ -1,6 +1,6 @@
 """Fill the "Latest releases" section of README.md and releases.json from GitHub Releases.
 
-releases.json is also read by williamjohanp.my.id, so keep its keys and fields stable.
+releases.json is also read by willjon.id, so keep its keys and fields stable.
 A product shows up by itself once its repo has a published release.
 """
 import json
