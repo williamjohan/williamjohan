@@ -25,7 +25,7 @@ I lead mobile development at Bapenda, the City of Surabaya's revenue agency. Our
 ## Latest releases
 
 <!-- releases:start -->
-- [**Embun v0.1.11**](https://github.com/williamjohan/embun-releases/releases/tag/v0.1.11), 23 Dec 2026
+- [**Embun v0.2.0**](https://github.com/williamjohan/embun-releases/releases/tag/v0.2.0), 27 Dec 2026
 - [**LacakNet v1.2.1**](https://github.com/williamjohan/lacaknet/releases/tag/v1.2.1), 4 Dec 2026
 <!-- releases:end -->
 
